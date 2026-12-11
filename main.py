@@ -4,13 +4,14 @@ class car():
         self.horsepower = horsepower
         print(self)
     def __add__(self, other):
+        self.horsemoew = other.horsepower
         return self
     def __lt__(self, other):
         return self.horsepower < other.horsepower
     def RACE(self):
-        print(f"The {self.model} races as fast as it can!\n")
+        print(f"The {self.model} races as fast as it can!\n" + "The " + self.horsepower + "horse power engine is roaring loud and strong!")
         
-class truck():
+class truck(car):
     # You'll need to change Truck
     placeholder = True
 
@@ -23,3 +24,4 @@ t1 = truck("Mitsubishi Minicab", 50)
 t1.RACE()
 
 print(c1+t1)
+
