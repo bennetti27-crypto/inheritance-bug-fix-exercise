@@ -19,7 +19,7 @@ class Truck(Car):
     placeholder = True
 
 #https://en.wikipedia.org/wiki/Ford_Model_T_engine
-c1 = car("Model T", 20)
+c1 = Car("Model T", 20)
 c1.race()
 
 #https://en.wikipedia.org/wiki/Mitsubishi_Minicab
