@@ -1,4 +1,4 @@
-class car():
+class Car():
     def __init__(self, model, horsepower):
         self.model = model
         self.horsepower = horsepower
@@ -11,7 +11,7 @@ class car():
     def race(self):
         print(f"The {self.model} races as fast as it can!\n" + "The " + str(self.horsepower) + "horse power engine is roaring loud and strong!")
    
-class truck(car):
+class Truck(Car):
     def __init__(self,model, horsepower):
         super().__init__(model, horsepower)
      
